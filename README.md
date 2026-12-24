@@ -1,6 +1,13 @@
-<h1>Hello! My name is Jiwoong Jeon, an <a href="https://www.linkedin.com/in/jiwoong-jeon-6b198b336/">Help Desk Professional</a>☺</h1>
+<h1>Hello! My name is Jiwoong Jeon, an <a href="https://www.linkedin.com/in/jiwoong-jeon-6b198b336/">Data Analyst</a>☺</h1>
 
-<h2>👨‍💻 Information Technology Projects:</h2>
+<h2>Analytics Projects:</h2>
+-<b>League of Legends Draft Simulator</b>
+
+-<b>Simulating Chick-fil-A using Arena</b>
+
+-<b>Music Popularity through Data Analytics</b>
+
+<h2>Information Technology Projects:</h2>
 
 - <b>osTicket (Help Desk Ticketing System)</b>
   - [osTicket: Prerequisites and Installation](https://github.com/jiwoongjeon89/osticket-prereqs)
