@@ -1,7 +1,7 @@
 <h1>Hello! My name is Jiwoong Jeon, an <a href="https://www.linkedin.com/in/jiwoong-jeon-6b198b336/">Data Analyst</a>☺</h1>
 
 <h2>Analytics Projects:</h2>
--[<b>League of Legends Draft Simulator</b>](https://github.com/jiwoongjeon89/LoL-Draft-Simulator)
+-<a href="https://github.com/jiwoongjeon89/LoL-Draft-Simulator"><b>League of Legends Draft Simulator</b></a>
 
 -<b>Simulating Chick-fil-A using Arena</b>
 
