@@ -1,11 +1,12 @@
 <h1>Hello! My name is Jiwoong Jeon, an <a href="https://www.linkedin.com/in/jiwoong-jeon-6b198b336/">Data Analyst</a>☺</h1>
 
 <h2>Analytics Projects:</h2>
--<a href="https://github.com/jiwoongjeon89/LoL-Draft-Simulator"><b>League of Legends Draft Simulator</b></a>
 
--<a href="https://github.com/jiwoongjeon89/Simulating-Chick-fil-A"><b>Simulating Chick-fil-A using Arena</b></a>
+- <a href="https://github.com/jiwoongjeon89/LoL-Draft-Simulator"><b>League of Legends Draft Simulator</b></a>
 
--<a href="https://github.com/jiwoongjeon89/Music-Popularity"><b>Music Popularity through Data Analytics</b></a>
+- <a href="https://github.com/jiwoongjeon89/Simulating-Chick-fil-A"><b>Simulating Chick-fil-A using Arena</b></a>
+
+- <a href="https://github.com/jiwoongjeon89/Music-Popularity"><b>Music Popularity through Data Analytics</b></a>
 
 <h2>Information Technology Projects:</h2>
 
