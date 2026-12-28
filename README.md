@@ -3,7 +3,8 @@
 <h2>Analytics Projects:</h2>
 -<a href="https://github.com/jiwoongjeon89/LoL-Draft-Simulator"><b>League of Legends Draft Simulator</b></a>
 
--<b>Simulating Chick-fil-A using Arena</b>
+
+-<a href="https://github.com/jiwoongjeon89/Simulating-Chick-fil-A"><b>Simulating Chick-fil-A using Arena</b></a>
 
 -<b>Music Popularity through Data Analytics</b>
 
