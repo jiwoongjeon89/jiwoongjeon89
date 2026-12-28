@@ -1,4 +1,4 @@
-<h1>Hello! My name is Jiwoong Jeon, an <a href="https://www.linkedin.com/in/jiwoong-jeon-6b198b336/">Data Analyst</a>☺</h1>
+<h1>Hello! My name is Jiwoong Jeon, a <a href="https://www.linkedin.com/in/jiwoong-jeon-6b198b336/">Data Analyst</a></h1>
 
 <h2>Analytics Projects:</h2>
 
