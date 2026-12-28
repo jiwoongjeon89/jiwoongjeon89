@@ -1,5 +1,8 @@
 <h1>Hello! My name is Jiwoong Jeon, a <a href="https://www.linkedin.com/in/jiwoong-jeon-6b198b336/">Data Analyst</a></h1>
 
+Analytical and music-focused professional pursuing a Master of Science in Analytics at Georgia Institute of Technology, with an interdisciplinary background in music performance, recording technology, statistical programming, and information technology. Experienced in managing technical workflows, maintaining data integrity, and working with digital audio systems in professional music environments. Combines musical training and technical problem-solving skills with an interest in music consumption trends, artist development, and data-driven talent discovery.
+
+
 <h2>Analytics Projects:</h2>
 
 - <a href="https://github.com/jiwoongjeon89/LoL-Draft-Simulator"><b>League of Legends Draft Simulator</b></a>
